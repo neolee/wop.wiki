@@ -7,7 +7,7 @@ Welcome to the World of Programming!
 * 支线课程：补上一些与课程主线没有直接关联，但可能需要了解的计算机基本概念、常用工具使用等知识。这部分比较推荐在课程初期自行学习，尤其是其中第一讲，对没有接触过电脑命令行界面的同学格外重要。
 * 专题点播: 不定期更新的一些专题，来自同学们提出的感兴趣的主题。
 
-具体请参考[视频课程详细列表]()。
+具体请参考[视频课程详细列表](https://github.com/neolee/wop-ecnu-pub/wiki/Video-Lectures)。
 
 ## 常见问题：GitHub
 
@@ -52,7 +52,7 @@ del .\scoop -Force
 ```
 
 ### 可不可以把 Scoop 装在我指定的目录下（比如别的盘下面）？
-答：可以，具体可以参考[官方指南](https://github.com/lukesampson/scoop/wiki/Quick-Start)。
+答：可以，具体可以参考 [官方指南](https://github.com/lukesampson/scoop/wiki/Quick-Start)。
 
 ### scoop checkup 是干什么的？
 答：这是 Scoop 的自检命令，一般按照其给出的建议做就好，比如在某些系统上它会建议你执行两个命令：
