@@ -35,7 +35,7 @@ python -V
 pip -V
 pip list
 ```
-如果自己无法解决，可以去开 [issue](https://github.com/neolee/pilot/issues) 来问，提问时附上上面检查的结果信息。
+如果自己无法解决，可以去开 [issue](https://github.com/neolee/wop-ecnu-pub/issues) 来问，提问时附上上面检查的结果信息。
 
 ### 如何重装 Scoop？
 答：依次运行以下命令：
