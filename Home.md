@@ -1,0 +1,72 @@
+Welcome to the World of Programming!
+
+## 补充资源
+
+作为课堂教学的补充，我们还录制了一些视频课程，主要涵盖两类内容：
+
+* 支线课程：补上一些与课程主线没有直接关联，但可能需要了解的计算机基本概念、常用工具使用等知识。这部分比较推荐在课程初期自行学习，尤其是其中第一讲，对没有接触过电脑命令行界面的同学格外重要。
+* 专题点播: 不定期更新的一些专题，来自同学们提出的感兴趣的主题。
+
+具体请参考[视频课程详细列表]()。
+
+## 常见问题：GitHub
+
+### 如何在 Issues 中贴图？
+答：拷贝图片，直接在输入框中粘贴；或者将图片文件拖到输入框中。输入框中会显示 “Uploading pic...”，等这句话变成 `<img src=...>` 的一串再提交。
+
+### 如何同步最新版本的学习用书到我 fork 的仓库里？
+答：打开你 fork 的学习用书仓库，点击 Compare 按钮，并按照 [GitHub 官方指引](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) 操作。完成后到记得到你电脑上学习用书目录下执行 `git pull` 即可。
+
+## 常见问题：环境配置
+
+**提示**：[配置指南](https://github.com/neolee/wop-ecnu-pub/blob/master/x1-setup.md) 会不断更新以反映我们收集到的问题和环境的变化，遇到环境配置问题可以先访问该指南最新版本。
+
+### Windows 下遇到问题怎么办？
+答：常规性的检查是在一个 PowerShell 命令行界面中依次执行如下的命令：
+```powershell
+$PSVersionTable.PSVersion.Major
+$env:Path
+
+scoop checkup
+scoop update
+
+which python
+python -V
+pip -V
+pip list
+```
+如果自己无法解决，可以去开 [issue](https://github.com/neolee/pilot/issues) 来问，提问时附上上面检查的结果信息。
+
+### 如何重装 Scoop？
+答：依次运行以下命令：
+```powershell
+scoop uninstall scoop
+Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+iwr -useb get.scoop.sh | iex
+```
+
+如果上面第一句不成功，尝试另一个方案（假定你的 Scoop 安装在缺省位置）：
+```powershell
+cd
+del .\scoop -Force
+```
+
+### 可不可以把 Scoop 装在我指定的目录下（比如别的盘下面）？
+答：可以，具体可以参考[官方指南](https://github.com/lukesampson/scoop/wiki/Quick-Start)。
+
+### scoop checkup 是干什么的？
+答：这是 Scoop 的自检命令，一般按照其给出的建议做就好，比如在某些系统上它会建议你执行两个命令：
+```powershell
+Set-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem' -Name 'LongPathsEnabled' -Value 1
+scoop install innounp dark
+```
+尤其是第一行命令，在一些系统上是很多问题的根源，遇到问题可以试试先运行它。
+
+### 如何重装 Homebrew？
+答：依次运行以下命令：
+```shell
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+xcode-select --install
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew update && brew doctor
+```
