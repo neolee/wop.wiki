@@ -7,7 +7,7 @@ Welcome to the World of Programming!
 * 支线课程：补上一些与课程主线没有直接关联，但可能需要了解的计算机基本概念、常用工具使用等知识。这部分比较推荐在课程初期自行学习，尤其是其中第一讲，对没有接触过电脑命令行界面的同学格外重要。
 * 专题点播: 不定期更新的一些专题，来自同学们提出的感兴趣的主题。
 
-具体请参考[视频课程详细列表](https://github.com/neolee/wop-ecnu-pub/wiki/Video-Lectures)。
+具体请参考这些补充资源的[详细列表](https://github.com/neolee/wop-ecnu-pub/wiki/Video-Lectures)。
 
 ## 常见问题：GitHub
 
