@@ -70,3 +70,10 @@ xcode-select --install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew update && brew doctor
 ```
+
+### 安装 JupyterLab （或用 `pip install` 安装其他包）发生网络错误怎么办？
+答：`pip` 从 PyPi 源下载和更新 Python 的第三方软件包，而国内有一些比较可靠地 PyPi 镜像源，比如清华的这个：
+
+> https://mirror.tuna.tsinghua.edu.cn/help/pypi/
+
+按里面的提示换用镜像源下载安装通常就没问题了。
